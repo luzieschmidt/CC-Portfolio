@@ -162,7 +162,7 @@ categories.forEach(category => {
 
     category.files.forEach(file => {
 
-        const button = document.createElement("button");
+        const button = document.createElement("div");
         button.className = "gallery-card";
 
         const img = document.createElement("img");
@@ -178,11 +178,7 @@ categories.forEach(category => {
         button.appendChild(img);
         row.appendChild(button);
 
-        button.addEventListener("click", () => {
-            document.getElementById("preview-image").src = img.src;
-            document.getElementById("preview-image").alt = img.alt;
-            document.getElementById("card-preview").showModal();
-        });
+    
 
     });
 
@@ -208,17 +204,4 @@ categories.forEach(category => {
     group.append(heading, description, wrapper);
     gallery.appendChild(group);
 
-});
-
-// Close enlarged card
-const preview = document.getElementById("card-preview");
-
-document.getElementById("close-preview").onclick = () => {
-    preview.close();
-};
-
-preview.addEventListener("click", event => {
-    if (event.target === preview) {
-        preview.close();
-    }
 });
