@@ -290,3 +290,6 @@ footer a {
     background-color: #171717;
     text-decoration: none;
 }
+.project img[src*="business.png"] {
+    clip-path: inset(0 0 0 4px round 8px);
+}
