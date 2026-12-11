@@ -160,7 +160,7 @@ categories.forEach(category => {
         row.classList.add("money-row");
     }
 
-    category.files.forEach(file => {
+    category.files.slice(0, 10).forEach(file => {
 
         const button = document.createElement("div");
         button.className = "gallery-card";
