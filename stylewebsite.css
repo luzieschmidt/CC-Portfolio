@@ -558,3 +558,6 @@ footer a {
         gap: 15px;
     }
 }
+.gallery-card {
+    cursor: default;
+}
