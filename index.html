@@ -1,17 +1,32 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+
+    <!-- character encoding -->
     <meta charset="UTF-8">
+
+    <!-- adjustment for different screen sizes -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- browser tab title -->
     <title>Luzie Schmidt | Portfolio</title>
+
+    <!-- connection to my css file -->
     <link rel="stylesheet" href="stylewebsite.css">
+
 </head>
 
 <body>
 
+    <!-- website header -->
+
     <header>
+
         <h1>Luzie Schmidt</h1>
+
+        <!-- navigation between sections -->
 
         <nav>
             <a href="#home">Home</a>
@@ -19,17 +34,20 @@
             <a href="#projects">Projects</a>
             <a href="#resume">Resume</a>
         </nav>
+
     </header>
 
     <main>
 
         <!-- home section -->
+
         <section id="home">
 
             <h2>Hello, I'm Luzie!</h2>
 
             <p>
-                I'm a multidisciplinary designer based in New York City, exploring graphic design, technology, and interactive experiences.
+                I'm a multidisciplinary designer based in New York City,
+                exploring graphic design, technology, and interactive experiences.
             </p>
 
             <h3>Welcome to my Portfolio</h3>
@@ -38,35 +56,36 @@
                 Explore my work, learn more about me, and discover my creative projects.
             </p>
 
+            <!-- link to my projects -->
+
             <a href="#projects">View My Projects</a>
 
         </section>
 
 
-        <!-- about section -->
+        <!-- about me section -->
+
         <section id="about">
 
             <h2>About Me</h2>
-
-            <h3>Who I Am</h3>
 
             <p>
                 Hi! I'm Luzie, a German designer currently based in New York City.
             </p>
 
             <p>
-                My work explores the intersection of graphic design, technology, storytelling, and interaction.
+                My work explores the intersection of graphic design,
+                technology, storytelling, and interaction.
             </p>
+
+            <!-- my education -->
 
             <h3>Education</h3>
 
-            <p>
-                Parsons School of Design - MFA Design and Technology
-            </p>
+            <p>Parsons School of Design - MFA Design and Technology</p>
+            <p>Weber State University - BFA Graphic Design</p>
 
-            <p>
-                Weber State University - BFA Graphic Design
-            </p>
+            <!-- my design interests -->
 
             <h3>My Interests</h3>
 
@@ -81,110 +100,154 @@
 
         </section>
 
+
         <!-- project section -->
 
-<section id="projects">
+        <section id="projects">
 
-    <h2>My Projects</h2>
+            <h2>My Projects</h2>
 
-    <p>A collection of projects exploring design, technology, and creativity.</p>
+            <p>
+                A collection of projects exploring design,
+                technology, and creativity.
+            </p>
 
-    <div class="project-grid">
+            <!-- grid for my individual projects -->
+
+            <div class="project-grid">
+
+                <!-- growing my own garden -->
+
+                <div class="project">
+
+                    <img src="images/garden.png"
+                         alt="Growing My Own Garden">
+
+                    <h3>Growing My Own Garden</h3>
+
+                    <p>Category: Interactive Game Design</p>
+
+                    <p>
+                        An interactive pixel-art game exploring personal growth.
+                    </p>
+
+                    <a href="assignment1/index.html">
+                        Explore the Project
+                    </a>
+
+                </div>
 
 
-        <div class="project">
+                <!-- puddle -->
 
-            <img src="images/garden.png" alt="Growing My Own Garden">
+                <div class="project">
 
-            <h3>Growing My Own Garden</h3>
+                    <img src="images/puddle.png"
+                         alt="Puddle">
 
-            <p>Category: Interactive Game Design</p>
+                    <h3>Puddle</h3>
 
-            <p>An interactive pixel-art game exploring personal growth.</p>
+                    <p>Category: Interactive Game Design & Creative Coding</p>
 
-            <a href="assignment1/index.html">
-                Explore the Project
+                    <p>
+                        A playful interactive frog game combining illustration,
+                        animation, and creative coding. Players help their
+                        frog grow through different levels.
+                    </p>
+
+                    <a href="assignment2/index.html">
+                        Play Puddle
+                    </a>
+
+                </div>
+
+
+                <!-- its just business -->
+
+                <div class="project">
+
+                    <img src="images/business.png"
+                         alt="It's Just Business">
+
+                    <h3>It's Just Business</h3>
+
+                    <p>Category: Board Game Design</p>
+
+                    <p>
+                        A strategic multiplayer board game about
+                        business and competition.
+                    </p>
+
+                    <a href="assignment3/index.html">
+                        Explore the Project
+                    </a>
+
+                </div>
+
+
+                <!-- inside my mind -->
+
+                <div class="project">
+
+                    <img src="images/mind.png"
+                         alt="Inside my Mind">
+
+                    <h3>Inside my Mind</h3>
+
+                    <p>Category: Interactive Data Visualization</p>
+
+                    <p>
+                        An interactive data visualization exploring
+                        my emotions over the course of one week.
+                    </p>
+
+                    <a href="assignment4/index.html">
+                        Explore the Project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- resume section -->
+
+        <section id="resume">
+
+            <h2>Resume</h2>
+
+            <!-- downloadable version of my resume -->
+
+            <a href="Luzie_Schmidt_Resume.pdf"
+               download
+               class="resume-button">
+                Download Resume (PDF)
             </a>
 
-        </div>
+            <h3>Luzie Schmidt</h3>
+            <p>Product Designer</p>
 
-        <div class="project">
 
-            <img src="images/puddle.png" alt="Puddle">
-
-            <h3>Puddle</h3>
-
-            <p>Category: Interactive Game Design & Creative Coding</p>
-
-            <p>A playful interactive frog game combining illustration, animation, and creative coding. Players help their frog grow through different levels.</p>
-
-           <a href="assignment2/index.html">
-            Play Puddle
-        </a>
-        </div>
-
-        <div class="project">
-
-            <img src="images/business.png" alt="It's Just Business">
-
-            <h3>It's Just Business</h3>
-
-            <p>Category: Board Game Design</p>
-
-            <p>A strategic multiplayer board game about business and competition.</p>
-            <a href="assignment3/index.html">
-    Explore the Project
-</a>
-
-        </div>
-
-        <div class="project">
-
-            <img src="images/mind.png" alt="Inside my Mind">
-
-            <h3>Inside my Mind</h3>
-
-            <p>Category: Interactive Data Visualisation</p>
-
-            <p>An interactive data visualization exploring my emotions over the course of one week.</p>
-
-            <a href="assignment4/index.html">
-            Explore the Project
-        </a>
-
-        </div>
-
-    </div>
-
-</section>
-        
-        <!-- resume section -->
-      <section id="resume">
-
-    <h2>Resume</h2>
-
-    <a href="Luzie_Schmidt_Resume.pdf"
-       download
-       class="resume-button">
-        Download Resume (PDF)
-    </a>
-
-    <h3>Luzie Schmidt</h3>
-    <p>Product Designer</p>
+            <!-- my contact information -->
 
             <h3>Contact</h3>
+
             <p>
                 Website:
                 <a href="https://luzieschmidt.com/">
-                    luzieschmidt.website
+                    luzieschmidt.com
                 </a>
             </p>
+
             <p>
                 Email:
                 <a href="mailto:luzieschmidt1@gmail.com">
                     luzieschmidt1@gmail.com
                 </a>
             </p>
+
             <p>
                 LinkedIn:
                 <a href="https://linkedin.com/in/luzie-schmidt">
@@ -192,94 +255,88 @@
                 </a>
             </p>
 
+
+            <!-- short introduction -->
+
             <h2>About</h2>
 
             <p>
-                Product designer passionate about creating intuitive, meaningful, and engaging digital experiences.
+                Product designer passionate about creating intuitive,
+                meaningful, and engaging digital experiences.
             </p>
 
             <p>
-                 I enjoy combining creativity, technology,
-                and user-centered thinking to transform
-                complex ideas into thoughtful, accessible,
-                and interactive solutions that balance
-                functionality with visual design.
+                I enjoy combining creativity, technology, and
+                user-centered thinking to transform complex ideas
+                into thoughtful and interactive solutions.
             </p>
+
+
+            <!-- educational background -->
 
             <h2>Education</h2>
 
-            <h3>Weber State University</h3>
-            <p>August 2022 - April 2026</p>
-            <p>Bachelor of Fine Arts in Graphic Design</p>
-            <p>GPA: 4.0</p>
-
             <h3>Parsons School of Design</h3>
-            <p>August 2026 - May 2028 (Expected)</p>
             <p>Master of Fine Arts in Design and Technology</p>
+            <p>August 2026 - May 2028 (Expected)</p>
+
+            <h3>Weber State University</h3>
+            <p>Bachelor of Fine Arts in Graphic Design</p>
+            <p>August 2022 - April 2026</p>
+            <p>GPA: 4.0 | Summa Cum Laude</p>
+
+
+            <!-- previous design experience -->
 
             <h2>Experience</h2>
 
             <h3>Visit Ogden</h3>
             <p>Graphic & UX/UI Designer</p>
-            <p>Industry-Based Learning Project</p>
             <p>January 2026 - April 2026</p>
-            <p>Ogden, Utah</p>
+
             <p>
-                Designed a tourism experience for Visit Ogden
-                that combined branding, wayfinding, UX thinking,
-                and print design into a dual-sided passport
-                featuring interactive stamp collection and
-                local business partnerships.
+                Designed an interactive tourism passport combining
+                branding, wayfinding, UX thinking, and print design.
             </p>
 
             <h3>AIGA</h3>
             <p>Vice President</p>
-            <p>Weber State University</p>
             <p>August 2025 - April 2026</p>
-            <p>Ogden, Utah</p>
+
             <p>
-                Supported design-focused events and visual
-                promotion for exhibitions and workshops.
-                Led an Adobe MAX recap workshop on Adobe
-                Substance 3D and emerging Illustrator tools.
+                Supported design events, exhibitions, workshops,
+                and visual promotion.
             </p>
 
             <h3>European Student Club</h3>
             <p>Graphic Designer</p>
-            <p>Weber State University</p>
             <p>August 2025 - April 2026</p>
-            <p>Ogden, Utah</p>
+
             <p>
-                Designed the club's visual identity and
-                created promotional materials including
-                social media graphics, flyers, and event
-                visuals. Maintained a cohesive brand
-                presence across digital and print platforms.
+                Developed the club's visual identity and
+                designed digital and printed promotional materials.
             </p>
 
             <h3>#ListenFirst Campaign</h3>
             <p>Graphic Designer</p>
-            <p>Weber State University</p>
             <p>June 2025 - August 2025</p>
-            <p>Ogden, Utah</p>
+
             <p>
-                Designed and managed social media content
-                for a mental health awareness campaign,
-                creating graphics, posts, and
-                promotional materials.
+                Designed social media content and promotional
+                materials for a mental health awareness campaign.
             </p>
 
             <h3>Ute Ullrich</h3>
             <p>Freelance Visual Designer</p>
-            <p>Singer / Speaker / Coach</p>
             <p>January 2022 - January 2023</p>
-            <p>Hamburg, Germany</p>
+
             <p>
-                Created visual assets, infographics,
-                and digital content for event promotion
-                and personal branding.
+                Created visual assets and digital content
+                for event promotion and personal branding.
             </p>
 
+
+            <!-- my design skills -->
 
             <h2>Skills</h2>
 
@@ -297,6 +354,9 @@
                 <li>User Research</li>
             </ul>
 
+
+            <!-- languages -->
+
             <h2>Languages</h2>
 
             <ul>
@@ -304,51 +364,50 @@
                 <li>English - Fluent</li>
             </ul>
 
-            <h2>Awards</h2>
 
-            <h3>Outstanding Graphic Designer Award</h3>
-            <p>2026</p>
+            <!-- awards and academic honors -->
 
-            <h3>Elizabeth Dee Visual Arts Scholarship</h3>
-            <p>2026</p>
-
-            <h3>Eccles, Joseph & Ellen Scholarship</h3>
-            <p>2023 - 2024</p>
-
-            <h3>Edna Ione Hall Scholarship</h3>
-            <p>2023 - 2024</p>
-
-            <h2>Honors</h2>
+            <h2>Awards & Honors</h2>
 
             <ul>
+                <li>Outstanding Graphic Designer Award 2026</li>
+                <li>Elizabeth Dee Visual Arts Scholarship 2026</li>
+                <li>Eccles, Joseph & Ellen Scholarship 2023 - 2024</li>
+                <li>Edna Ione Hall Scholarship 2023 - 2024</li>
                 <li>Summa Cum Laude</li>
                 <li>Honors Program Graduate</li>
                 <li>Phi Kappa Phi Member</li>
             </ul>
 
+
+            <!-- exhibitions and design events -->
+
             <h2>Engagement</h2>
 
-            <h3>BFA Graphic Design Exhibition</h3>
-            <p>2026</p>
-
-            <h3>Invited Student Portfolio Presentation</h3>
-            <p>Weber State University, 2025</p>
-
-            <h3>Sustainability Printmaking Exhibition</h3>
-            <p>2025</p>
-
-            <h3>Adobe MAX, Los Angeles</h3>
-            <p>Conference Attendee, 2025</p>
+            <ul>
+                <li>BFA Graphic Design Exhibition 2026</li>
+                <li>Invited Student Portfolio Presentation 2025</li>
+                <li>Sustainability Printmaking Exhibition 2025</li>
+                <li>Adobe MAX Conference 2025</li>
+            </ul>
 
         </section>
 
-            </main>
+    </main>
 
-            <footer>
-                <p>Portfolio by Luzie Schmidt</p>
 
-                <a href="#home">Back to Top</a>
-            </footer>
+    <!-- bottom of my website -->
 
-        </body>
-        </html>
+    <footer>
+
+        <p>Portfolio by Luzie Schmidt</p>
+
+        <!-- link back to the top -->
+
+        <a href="#home">Back to Top</a>
+
+    </footer>
+
+</body>
+
+</html>

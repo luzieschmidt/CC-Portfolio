@@ -1,5 +1,5 @@
 
-/* general settings */
+/* general website settings */
 
 * {
     box-sizing: border-box;
@@ -19,7 +19,7 @@ body {
 }
 
 
-/* header and the navigation */
+/* header layout */
 
 header {
     display: flex;
@@ -34,6 +34,9 @@ header h1 {
     font-size: 24px;
     margin: 0;
 }
+
+
+/* navigation links */
 
 nav {
     display: flex;
@@ -52,11 +55,14 @@ nav a:hover {
 }
 
 
-/* general section layout */
+/* spacing for each section */
 
 section {
     padding: 80px 8%;
 }
+
+
+/* main headings */
 
 h2 {
     font-size: 56px;
@@ -65,17 +71,26 @@ h2 {
     margin-bottom: 30px;
 }
 
+
+/* smaller headings */
+
 h3 {
     font-size: 26px;
     margin-top: 35px;
     margin-bottom: 15px;
 }
 
+
+/* paragraph styling */
+
 p {
     font-size: 18px;
     line-height: 1.6;
     max-width: 750px;
 }
+
+
+/* general link styling */
 
 a {
     color: #2845ff;
@@ -97,6 +112,9 @@ a:hover {
     background-color: #f5f3ed;
 }
 
+
+/* large responsive welcome text */
+
 #home h2 {
     font-size: clamp(60px, 10vw, 140px);
     line-height: 0.95;
@@ -108,6 +126,9 @@ a:hover {
     font-size: 22px;
     max-width: 650px;
 }
+
+
+/* view my projects button */
 
 #home a {
     background-color: #2845ff;
@@ -125,12 +146,15 @@ a:hover {
 }
 
 
-/* about section */
+/* about me section */
 
 #about {
     background-color: #2845ff;
     color: white;
 }
+
+
+/* layout for my interests */
 
 #about ul {
     display: flex;
@@ -139,6 +163,9 @@ a:hover {
     padding: 0;
     list-style: none;
 }
+
+
+/* rounded interest labels */
 
 #about li {
     border: 1px solid white;
@@ -153,12 +180,18 @@ a:hover {
     background-color: #ffffff;
 }
 
+
+/* two projects per row */
+
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
     margin-top: 40px;
 }
+
+
+/* individual project containers */
 
 .project {
     background-color: #f5f3ed;
@@ -167,9 +200,15 @@ a:hover {
     transition: transform 0.3s;
 }
 
+
+/* slight movement when hovering */
+
 .project:hover {
     transform: translateY(-5px);
 }
+
+
+/* project text styling */
 
 .project h3 {
     margin-top: 20px;
@@ -186,7 +225,7 @@ a:hover {
 }
 
 
-/* images */
+/* general image styling */
 
 img {
     width: 100%;
@@ -195,10 +234,23 @@ img {
     border-radius: 8px;
 }
 
+
+/* consistent project thumbnail sizes */
+
 .project img {
     height: 280px;
     object-fit: cover;
 }
+
+
+/* removing the black edge from the image */
+
+.project img[src*="business.png"] {
+    clip-path: inset(0 0 0 4px round 8px);
+}
+
+
+/* embedded interactive projects */
 
 iframe {
     width: 100%;
@@ -208,11 +260,35 @@ iframe {
 }
 
 
+/* centering my p5 sketches */
+
+#sketch-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+
+/* responsive canvas size */
+
+#sketch-container canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 12px;
+}
+
+
 /* resume section */
 
 #resume {
     background-color: #f5f3ed;
 }
+
+
+/* resume headings */
 
 #resume h2 {
     font-size: 36px;
@@ -225,6 +301,9 @@ iframe {
     font-size: 22px;
 }
 
+
+/* resume text */
+
 #resume p {
     font-size: 16px;
     margin: 6px 0;
@@ -236,45 +315,8 @@ iframe {
 }
 
 
-/* footer */
+/* download resume button */
 
-footer {
-    background-color: #171717;
-    color: white;
-    padding: 40px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-footer a {
-    color: white;
-}
-#sketch-container {
-    margin-top: 30px;
-    width: 100%;
-}
-
-#sketch-container canvas {
-    display: block;
-    max-width: 100%;
-    height: auto !important;
-}
-#sketch-container {
-    width: 100%;
-    display: flex;
-    justify-content: center;
-    margin: 40px auto;
-}
-
-#sketch-container canvas {
-    display: block;
-    max-width: 100%;
-    height: auto !important;
-    margin: 0 auto !important;
-    border-radius: 12px;
-}
 .resume-button {
     display: inline-block;
     background-color: #2845ff;
@@ -290,15 +332,20 @@ footer a {
     background-color: #171717;
     text-decoration: none;
 }
-.project img[src*="business.png"] {
-    clip-path: inset(0 0 0 4px round 8px);
-}
-/* It's Just Business */
+
+
+/* its just business */
+
+
+/* main board game image */
 
 .business-hero {
     width: 100%;
     clip-path: inset(0 0 0 6px round 8px);
 }
+
+
+/* links to my other websites */
 
 .project-links {
     display: flex;
@@ -306,6 +353,9 @@ footer a {
     gap: 15px;
     margin: 30px 0;
 }
+
+
+/* project link buttons */
 
 .project-links a {
     background-color: #2845ff;
@@ -321,7 +371,8 @@ footer a {
     text-decoration: none;
 }
 
-/* Tools and Technologies */
+
+/* tools and technologies */
 
 .tools-list {
     display: flex;
@@ -329,6 +380,9 @@ footer a {
     gap: 12px;
     margin: 25px 0 60px;
 }
+
+
+/* individual tool labels */
 
 .tools-list span {
     border: 1px solid #171717;
@@ -338,6 +392,9 @@ footer a {
     transition: all 0.25s ease;
 }
 
+
+/* color change when hovering */
+
 .tools-list span:hover {
     background: #2845ff;
     border-color: #2845ff;
@@ -345,219 +402,200 @@ footer a {
 }
 
 
-/* Game Component Galleries */
+/* player dashboard section */
+
+.dashboard-section {
+    margin: 50px 0;
+}
+
+
+/* smaller dashboard mockup */
+
+.dashboard-section .dashboard-overview {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    margin: 25px 0;
+}
+
+
+/* two dashboard designs per row */
+
+.dashboard-section .dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-width: 850px;
+    margin: 25px 0;
+}
+
+
+/* consistent dashboard image sizes */
+
+.dashboard-section .dashboard-grid img {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    margin: 0;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+
+/* game component galleries */
+
+
+/* spacing between card categories */
 
 .gallery-group {
     margin: 45px 0 65px;
 }
+
+
+/* category headings */
 
 .gallery-group h4 {
     font-size: 24px;
     margin-bottom: 10px;
 }
 
+
+/* category descriptions */
+
 .gallery-group p {
     font-size: 16px;
     margin-bottom: 20px;
 }
 
-.gallery-instructions {
-    color: #777;
-    font-size: 14px;
-}
 
-.gallery-wrapper {
-    position: relative;
-}
-
-.card-row {
-    display: flex;
-    gap: 20px;
-    overflow-x: auto;
-    padding: 25px 10px;
-    scroll-behavior: smooth;
-    scroll-snap-type: x proximity;
-    scrollbar-width: thin;
-    scrollbar-color: #aaa transparent;
-}
-
-.gallery-card {
-    flex: 0 0 165px;
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: zoom-in;
-    scroll-snap-align: start;
-    transition: transform 0.25s ease;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: auto;
-    display: block;
-    border-radius: 10px;
-    transition: filter 0.25s ease;
-}
-
-.gallery-card:hover {
-    transform: translateY(-12px) scale(1.04);
-}
-
-.gallery-card:hover img {
-    filter: drop-shadow(0 12px 10px rgba(0,0,0,0.15));
-}
-
-
-/* Gallery Navigation */
-
-.gallery-arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    border: none;
-    background: #171717;
-    color: white;
-    font-size: 28px;
-    cursor: pointer;
-    z-index: 2;
-}
-
-.gallery-arrow:hover {
-    background: #2845ff;
-}
-
-.gallery-arrow.previous {
-    left: -20px;
-}
-
-.gallery-arrow.next {
-    right: -20px;
-}
-
-
-/* Currency Gallery */
-
-.money-row .gallery-card {
-    flex-basis: 280px;
-}
-
-
-/* Enlarged Card Preview */
-
-#card-preview {
-    background: transparent;
-    border: none;
-    padding: 35px;
-    max-width: 90vw;
-    max-height: 95vh;
-    overflow: visible;
-}
-
-#card-preview::backdrop {
-    background: rgba(0, 0, 0, 0.85);
-    backdrop-filter: blur(8px);
-}
-
-#preview-image {
-    width: auto;
-    height: auto;
-    max-width: 75vw;
-    max-height: 80vh;
-    object-fit: contain;
-    margin: auto;
-}
-
-#close-preview {
-    position: absolute;
-    top: 0;
-    right: 0;
-    border: none;
-    background: white;
-    color: black;
-    width: 35px;
-    height: 35px;
-    border-radius: 50%;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-
-/* Mobile */
-
-@media (max-width: 600px) {
-
-    .gallery-card {
-        flex-basis: 125px;
-    }
-
-    .money-row .gallery-card {
-        flex-basis: 220px;
-    }
-
-    .gallery-arrow {
-        display: none;
-    }
-
-    .card-row {
-        gap: 12px;
-    }
-}
-/* Updated Game Card Grid */
+/* five cards per row */
 
 .card-row {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 25px;
-    overflow: visible;
     padding: 20px 0;
-    scroll-snap-type: none;
 }
+
+
+/* individual card containers */
 
 .gallery-card {
     width: 100%;
     min-width: 0;
-    padding: 0;
+    transition: transform 0.25s ease;
 }
+
+
+/* individual card images */
 
 .gallery-card img {
     width: 100%;
     height: auto;
     object-fit: contain;
+    border-radius: 10px;
+    transition: filter 0.25s ease;
 }
 
-.gallery-arrow {
-    display: none;
-}
+
+/* slight movement when hovering */
 
 .gallery-card:hover {
     transform: translateY(-6px) scale(1.03);
 }
 
-/* Currency Grid */
+
+/* shadow when hovering */
+
+.gallery-card:hover img {
+    filter: drop-shadow(0 12px 10px rgba(0, 0, 0, 0.15));
+}
+
+
+/* three currency designs per row */
 
 .money-row {
     grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
-/* Tablet */
+
+/* footer section */
+
+footer {
+    background-color: #171717;
+    color: white;
+    padding: 40px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: white;
+}
+
+
+/* adjustment for tablets */
 
 @media (max-width: 900px) {
+
+    /* three cards per row */
+
     .card-row {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+
 }
 
-/* Mobile */
+
+/* adjustment for smaller screens */
 
 @media (max-width: 600px) {
+
+    /* smaller section spacing */
+
+    section {
+        padding: 50px 6%;
+    }
+
+    /* smaller headings */
+
+    h2 {
+        font-size: 40px;
+    }
+
+    /* one project per row */
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* smaller project thumbnails */
+
+    .project img {
+        height: 220px;
+    }
+
+    /* two cards per row */
+
     .card-row {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 15px;
     }
-}
-.gallery-card {
-    cursor: default;
+
+    /* smaller dashboard spacing */
+
+    .dashboard-section .dashboard-grid {
+        gap: 10px;
+    }
+
+    /* smaller navigation spacing */
+
+    nav {
+        gap: 15px;
+    }
+
 }
