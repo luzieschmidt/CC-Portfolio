@@ -505,3 +505,56 @@ footer a {
         gap: 12px;
     }
 }
+/* Updated Game Card Grid */
+
+.card-row {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 25px;
+    overflow: visible;
+    padding: 20px 0;
+    scroll-snap-type: none;
+}
+
+.gallery-card {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.gallery-arrow {
+    display: none;
+}
+
+.gallery-card:hover {
+    transform: translateY(-6px) scale(1.03);
+}
+
+/* Currency Grid */
+
+.money-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .card-row {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .card-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+}
