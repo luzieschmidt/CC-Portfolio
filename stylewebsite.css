@@ -293,3 +293,30 @@ footer a {
 .project img[src*="business.png"] {
     clip-path: inset(0 0 0 4px round 8px);
 }
+/* It's Just Business */
+
+.business-hero {
+    width: 100%;
+    clip-path: inset(0 0 0 6px round 8px);
+}
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.project-links a {
+    background-color: #2845ff;
+    color: white;
+    padding: 16px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.project-links a:hover {
+    background-color: #171717;
+    text-decoration: none;
+}
