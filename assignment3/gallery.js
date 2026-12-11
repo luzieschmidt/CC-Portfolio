@@ -187,8 +187,12 @@ categories.forEach(category => {
     }
 
 
-    // maximum of ten cards per category
-    category.files.slice(0, 10).forEach(file => {
+        // show all business cards and limit other categories
+    const visibleCards = category.title === "Business Cards"
+        ? category.files
+        : category.files.slice(0, 10);
+
+    visibleCards.forEach(file => {
 
         // container for each individual card
         const card = document.createElement("div");
