@@ -745,3 +745,8 @@ function resetGame() {
     );
   }
 }
+window.addEventListener("keydown", function(event) {
+    if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) {
+        event.preventDefault();
+    }
+});
