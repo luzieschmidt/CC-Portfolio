@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -27,34 +28,42 @@
 
         <section>
 
+            <!-- Project Introduction -->
+
             <h2>It's Just Business</h2>
 
             <p>Hybrid Board Game Design | Major Studio 1</p>
 
             <p>
-    It's Just Business is an immersive hybrid board game
-    inspired by open-world video games. The project focuses
-    on bringing imaginative play back into adulthood and
-    creating an experience that brings people together.
-</p>
+                It's Just Business is an immersive hybrid board game
+                inspired by open-world video games. The project focuses
+                on bringing imaginative play back into adulthood and
+                creating an experience that brings people together.
+            </p>
 
-<div class="project-links">
+            <div class="project-links">
 
-    <a href="https://luzieschmidt.github.io/its-just-business/"
-       target="_blank">
-        Explore the Digital Companion
-    </a>
+                <a href="https://luzieschmidt.github.io/its-just-business/"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore the Digital Companion
+                </a>
 
-    <a href="https://luzieschmidt.github.io/manifesto-zine/"
-       target="_blank">
-        View the Manifesto Zine
-    </a>
+                <a href="https://luzieschmidt.github.io/manifesto-zine/"
+                   target="_blank" rel="noopener noreferrer">
+                    View the Manifesto Zine
+                </a>
 
-</div>
+            </div>
 
-<img class="business-hero"
-     src="../images/business.png"
-     alt="It's Just Business Board Game">
+            <!-- Main Project Image -->
+
+            <img class="business-hero"
+                 src="../images/business.png"
+                 alt="It's Just Business Board Game">
+
+
+            <!-- Project Overview -->
+
             <h3>Project Overview</h3>
 
             <p>
@@ -65,6 +74,9 @@
                 of their decisions.
             </p>
 
+
+            <!-- Research Question -->
+
             <h3>Research Question</h3>
 
             <p>
@@ -74,7 +86,19 @@
                 power, and morality?
             </p>
 
+
+            <!-- Design and Development -->
+
             <h3>Design and Development</h3>
+
+            <p>
+                Inspired by open-world video games, I wanted to
+                bring elements of digital gameplay into a physical
+                board game. I developed an illustrated city with
+                six different districts, individual businesses,
+                characters, pets, and a variety of interactive
+                game mechanics.
+            </p>
 
             <p>
                 The project combines illustration, game design,
@@ -83,23 +107,124 @@
                 an immersive gameplay experience.
             </p>
 
+
+            <!-- Digital Companion -->
+
             <h3>Digital Companion</h3>
 
             <p>
-                The digital companion extends the physical
-                board game by allowing players to manage
-                their characters, businesses, money, Street
-                Cred, Heat, and secret missions.
+                In addition to the physical board game, I designed
+                and coded a digital companion that allows players
+                to manage their characters, businesses, money,
+                Street Cred, Heat, and secret missions.
             </p>
+
+            <p>
+                The website also includes augmented reality
+                experiences that allow players to interact
+                with elements of the physical game.
+            </p>
+
+
+            <!-- Manifesto Zine -->
+
+            <h3>Manifesto Zine</h3>
+
+            <p>
+                Alongside the board game, I created a manifesto
+                exploring the importance of play, imagination,
+                creativity, and human connection in everyday life.
+                The manifesto encourages adults to make more
+                room for play.
+            </p>
+
+
+            <!-- Tools and Technologies -->
+
+            <h3>Tools & Technologies</h3>
+
+            <p>
+                Throughout this project, I worked with a combination
+                of digital design tools, creative coding, and
+                physical fabrication techniques.
+            </p>
+
+            <div class="tools-list">
+
+                <span>Procreate</span>
+                <span>Adobe Photoshop</span>
+                <span>Adobe Illustrator</span>
+                <span>Adobe InDesign</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Sublime Text</span>
+                <span>GitHub</span>
+                <span>Artivive</span>
+                <span>3D Printing</span>
+                <span>Papercraft</span>
+
+            </div>
+
+
+            <!-- Game Components -->
+
+            <h3>Game Components</h3>
+
+            <p>
+                Every component of the game was individually
+                designed to bring the fictional world of Palm City
+                to life. From character illustrations and business
+                cards to custom currency, each element contributes
+                to the visual identity and gameplay experience.
+            </p>
+
+            <p class="gallery-instructions">
+                Scroll horizontally to explore each collection.
+                Click on any card to view it in more detail.
+            </p>
+
+
+            <!-- Automatically Generated Card Galleries -->
+
+            <div id="card-galleries"></div>
+
+
+            <!-- Enlarged Card Preview -->
+
+            <dialog id="card-preview">
+
+                <button id="close-preview" aria-label="Close preview">
+                    &times;
+                </button>
+
+                <img id="preview-image" alt="Enlarged game card">
+
+            </dialog>
+
 
         </section>
 
     </main>
 
+
+    <!-- Footer -->
+
     <footer>
+
         <p>Portfolio by Luzie Schmidt</p>
-        <a href="../index.html#projects">Back to Projects</a>
+
+        <a href="../index.html#projects">
+            Back to Projects
+        </a>
+
     </footer>
+
+
+    <!-- Gallery JavaScript -->
+
+    <script src="gallery.js"></script>
+    
 
 </body>
 
