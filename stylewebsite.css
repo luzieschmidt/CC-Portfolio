@@ -320,3 +320,188 @@ footer a {
     background-color: #171717;
     text-decoration: none;
 }
+
+/* Tools and Technologies */
+
+.tools-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0 60px;
+}
+
+.tools-list span {
+    border: 1px solid #171717;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+
+.tools-list span:hover {
+    background: #2845ff;
+    border-color: #2845ff;
+    color: white;
+}
+
+
+/* Game Component Galleries */
+
+.gallery-group {
+    margin: 45px 0 65px;
+}
+
+.gallery-group h4 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.gallery-group p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.gallery-instructions {
+    color: #777;
+    font-size: 14px;
+}
+
+.gallery-wrapper {
+    position: relative;
+}
+
+.card-row {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 25px 10px;
+    scroll-behavior: smooth;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+    scrollbar-color: #aaa transparent;
+}
+
+.gallery-card {
+    flex: 0 0 165px;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: zoom-in;
+    scroll-snap-align: start;
+    transition: transform 0.25s ease;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+    transition: filter 0.25s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-12px) scale(1.04);
+}
+
+.gallery-card:hover img {
+    filter: drop-shadow(0 12px 10px rgba(0,0,0,0.15));
+}
+
+
+/* Gallery Navigation */
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background: #171717;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.gallery-arrow:hover {
+    background: #2845ff;
+}
+
+.gallery-arrow.previous {
+    left: -20px;
+}
+
+.gallery-arrow.next {
+    right: -20px;
+}
+
+
+/* Currency Gallery */
+
+.money-row .gallery-card {
+    flex-basis: 280px;
+}
+
+
+/* Enlarged Card Preview */
+
+#card-preview {
+    background: transparent;
+    border: none;
+    padding: 35px;
+    max-width: 90vw;
+    max-height: 95vh;
+    overflow: visible;
+}
+
+#card-preview::backdrop {
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+}
+
+#preview-image {
+    width: auto;
+    height: auto;
+    max-width: 75vw;
+    max-height: 80vh;
+    object-fit: contain;
+    margin: auto;
+}
+
+#close-preview {
+    position: absolute;
+    top: 0;
+    right: 0;
+    border: none;
+    background: white;
+    color: black;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .gallery-card {
+        flex-basis: 125px;
+    }
+
+    .money-row .gallery-card {
+        flex-basis: 220px;
+    }
+
+    .gallery-arrow {
+        display: none;
+    }
+
+    .card-row {
+        gap: 12px;
+    }
+}
