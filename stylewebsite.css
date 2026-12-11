@@ -275,3 +275,18 @@ footer a {
     margin: 0 auto !important;
     border-radius: 12px;
 }
+.resume-button {
+    display: inline-block;
+    background-color: #2845ff;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: background-color 0.3s;
+}
+
+.resume-button:hover {
+    background-color: #171717;
+    text-decoration: none;
+}
