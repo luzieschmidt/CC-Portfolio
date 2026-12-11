@@ -6,11 +6,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Puddle | Luzie Schmidt</title>
+    <title>Inside my Mind | Luzie Schmidt</title>
 
     <link rel="stylesheet" href="../stylewebsite.css">
 
     <script src="https://cdn.jsdelivr.net/npm/p5@2.4.0/lib/p5.min.js"></script>
+
+    <style>
+        canvas {
+            display: block;
+            margin: 30px auto;
+            max-width: 84%;
+            height: auto !important;
+        }
+
+        #sketch-container canvas {
+            max-width: 100%;
+            margin: 30px 0 0;
+        }
+    </style>
 </head>
 
 <body>
@@ -30,11 +44,11 @@
 
         <section>
 
-            <h2>Puddle</h2>
+            <h2>Inside my Mind</h2>
 
-            <p>A playful interactive frog game combining illustration, animation, and creative coding. Players help their frog grow by feeding and caring for it.</p>
+            <p>An interactive data visualization exploring my emotions over the course of one week. Each glowing orb represents an emotional memory, with different colors and sizes reflecting emotions and their intensity.</p>
 
-            <p>Select an item from the toolbar and click on the frog's mouth to feed it.</p>
+            <p>Filter by day and hover over the orbs to explore individual emotional memories.</p>
 
             <div id="sketch-container"></div>
 
