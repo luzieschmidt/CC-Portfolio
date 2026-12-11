@@ -3,18 +3,72 @@
 <html lang="en">
 
 <head>
+
+    <!-- character -->
     <meta charset="UTF-8">
+
+    <!-- adjustment for different screen sizes -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- browser title -->
     <title>It's Just Business | Luzie Schmidt</title>
 
+    <!-- connection to my main css file -->
     <link rel="stylesheet" href="../stylewebsite.css">
+
+    <style>
+
+        /* spacing around the dashboard section */
+
+        .dashboard-section {
+            margin-top: 50px;
+            margin-bottom: 50px;
+        }
+
+        /* smaller dashboard mockup */
+
+        .dashboard-section .dashboard-overview {
+            display: block !important;
+            width: 100% !important;
+            max-width: 650px !important;
+            height: auto !important;
+            margin: 25px 0;
+        }
+
+        /* two dashboards per row */
+
+        .dashboard-section .dashboard-grid {
+            display: grid !important;
+            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            gap: 20px;
+            width: 100%;
+            max-width: 850px;
+            margin: 25px 0;
+        }
+
+        /* consistent image sizes and proportions */
+
+        .dashboard-section .dashboard-grid img {
+            display: block;
+            width: 100% !important;
+            max-width: 100% !important;
+            height: auto !important;
+            margin: 0;
+        }
+
+    </style>
+
 </head>
 
 <body>
 
+    <!-- main website header -->
+
     <header>
+
         <h1>Luzie Schmidt</h1>
+
+        <!-- navigation back to my portfolio -->
 
         <nav>
             <a href="../index.html#home">Home</a>
@@ -22,13 +76,17 @@
             <a href="../index.html#projects">Projects</a>
             <a href="../index.html#resume">Resume</a>
         </nav>
+
     </header>
+
+
+    <!-- main project content -->
 
     <main>
 
         <section>
 
-            <!-- Project Introduction -->
+            <!-- project title and introduction -->
 
             <h2>It's Just Business</h2>
 
@@ -41,28 +99,38 @@
                 creating an experience that brings people together.
             </p>
 
+
+            <!-- links to my other project websites -->
+
             <div class="project-links">
 
+                <!-- digital companion in a new tab -->
+
                 <a href="https://luzieschmidt.github.io/its-just-business/"
-                   target="_blank" rel="noopener noreferrer">
+                   target="_blank"
+                   rel="noopener noreferrer">
                     Explore the Digital Companion
                 </a>
 
+                <!-- manifesto zine in a new tab -->
+
                 <a href="https://luzieschmidt.github.io/manifesto-zine/"
-                   target="_blank" rel="noopener noreferrer">
+                   target="_blank"
+                   rel="noopener noreferrer">
                     View the Manifesto Zine
                 </a>
 
             </div>
 
-            <!-- Main Project Image -->
+
+            <!-- main board game mockup -->
 
             <img class="business-hero"
                  src="../images/business.png"
                  alt="It's Just Business Board Game">
 
 
-            <!-- Project Overview -->
+            <!-- overview of the game -->
 
             <h3>Project Overview</h3>
 
@@ -75,7 +143,7 @@
             </p>
 
 
-            <!-- Research Question -->
+            <!-- my main research question -->
 
             <h3>Research Question</h3>
 
@@ -87,7 +155,7 @@
             </p>
 
 
-            <!-- Design and Development -->
+            <!-- inspiration and design process -->
 
             <h3>Design and Development</h3>
 
@@ -108,7 +176,7 @@
             </p>
 
 
-            <!-- Digital Companion -->
+            <!-- digital part of my board game -->
 
             <h3>Digital Companion</h3>
 
@@ -126,7 +194,7 @@
             </p>
 
 
-            <!-- Manifesto Zine -->
+            <!-- manifesto about the importance of play -->
 
             <h3>Manifesto Zine</h3>
 
@@ -139,7 +207,7 @@
             </p>
 
 
-            <!-- Tools and Technologies -->
+            <!-- programs and technologies used -->
 
             <h3>Tools & Technologies</h3>
 
@@ -148,6 +216,8 @@
                 of digital design tools, creative coding, and
                 physical fabrication techniques.
             </p>
+
+            <!-- individual rounded labels -->
 
             <div class="tools-list">
 
@@ -166,10 +236,8 @@
 
             </div>
 
-            <!-- Player Dashboard -->
 
-            <div class="dashboard-section">
-            <!-- Player Dashboard -->
+            <!-- physical player dashboards -->
 
             <div class="dashboard-section">
 
@@ -183,41 +251,43 @@
                     four different color variations for players to choose from.
                 </p>
 
-                <img src="dashboardoverview.png"
-                     alt="Player Dashboard Overview"
-                     style="display: block !important;
-                            width: 100% !important;
-                            max-width: 650px !important;
-                            height: auto !important;
-                            margin: 25px 0;">
+                <!-- dashboard mockup with game components -->
 
-                <div style="display: grid !important;
-                            grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-                            gap: 20px;
-                            width: 100%;
-                            max-width: 850px;
-                            margin: 25px 0;">
+                <img class="dashboard-overview"
+                     src="dashboardoverview.png"
+                     alt="Player Dashboard Overview">
+
+
+                <!-- four dashboard color variations -->
+
+                <div class="dashboard-grid">
+
+                    <!-- purple version -->
 
                     <img src="dashboard1.png"
-                         alt="Purple Dashboard"
-                         style="width: 100% !important; height: auto !important; margin: 0;">
+                         alt="Purple Dashboard">
+
+                    <!-- blue version -->
 
                     <img src="dashboard2.png"
-                         alt="Blue Dashboard"
-                         style="width: 100% !important; height: auto !important; margin: 0;">
+                         alt="Blue Dashboard">
+
+                    <!-- orange version -->
 
                     <img src="dashboard3.png"
-                         alt="Orange Dashboard"
-                         style="width: 100% !important; height: auto !important; margin: 0;">
+                         alt="Orange Dashboard">
+
+                    <!-- pink version -->
 
                     <img src="dashboard4.png"
-                         alt="Pink Dashboard"
-                         style="width: 100% !important; height: auto !important; margin: 0;">
+                         alt="Pink Dashboard">
 
                 </div>
 
             </div>
-            <!-- Game Components -->
+
+
+            <!-- individual game components -->
 
             <h3>Game Components</h3>
 
@@ -230,21 +300,22 @@
             </p>
 
 
-            <!-- Automatically Generated Card Galleries -->
+            <!-- container for my automatically generated galleries -->
 
             <div id="card-galleries"></div>
-
 
         </section>
 
     </main>
 
 
-    <!-- Footer -->
+    <!-- bottom of the project page -->
 
     <footer>
 
         <p>Portfolio by Luzie Schmidt</p>
+
+        <!-- link back to my other projects -->
 
         <a href="../index.html#projects">
             Back to Projects
@@ -253,10 +324,9 @@
     </footer>
 
 
-    <!-- Gallery JavaScript -->
+    <!-- javascript for generating the card galleries -->
 
     <script src="gallery.js"></script>
-
 
 </body>
 
