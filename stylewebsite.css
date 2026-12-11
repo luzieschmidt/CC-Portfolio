@@ -251,3 +251,27 @@ footer {
 footer a {
     color: white;
 }
+#sketch-container {
+    margin-top: 30px;
+    width: 100%;
+}
+
+#sketch-container canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+}
+#sketch-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 40px auto;
+}
+
+#sketch-container canvas {
+    display: block;
+    max-width: 100%;
+    height: auto !important;
+    margin: 0 auto !important;
+    border-radius: 12px;
+}
