@@ -46,6 +46,13 @@
     </footer>
 
     <script src="sketch.js"></script>
+    <script>
+window.addEventListener("keydown", function(e) {
+    if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(e.key)) {
+        e.preventDefault();
+    }
+}, { capture: true, passive: false });
+</script>
 
 </body>
 </html>
